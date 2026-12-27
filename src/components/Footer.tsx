@@ -25,6 +25,9 @@ export function Footer() {
             <Link href="/challenges-guide" className="hover:underline">Challenges</Link>
             <Link href="/hunting-weapons" className="hover:underline">Weapons</Link>
             <Link href="/exotics-hunting-requests" className="hover:underline">Exotics</Link>
+            <Link href="/missable-content-checklist" className="hover:underline">Missables</Link>
+            <Link href="/gold-bars-treasure-maps" className="hover:underline">Gold Bars</Link>
+            <Link href="/trinkets-talismans" className="hover:underline">Trinkets</Link>
             <Link href="/pc-stutter-fix" className="hover:underline">Stutter Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>
             <Link href="/privacy" className="hover:underline">Privacy</Link>

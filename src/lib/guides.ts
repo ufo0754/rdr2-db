@@ -61,4 +61,22 @@ export const guides = {
       "Both Algernon Wasp's 5-stage Exotics questline and Ms. Hobbs's 5-stage Hunting Requests stay unchecked on the 100% log until the entire chain is finished. Pre-collect feathers, orchids, and pristine small carcasses before picking up active requests to avoid lowered spawn rates and spoilage.",
     sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
   },
+  "/missable-content-checklist": {
+    label: "Missables Checklist",
+    answer:
+      "While 100% completion is never locked out, 4 trophies (Give to the Poor, Errand Boy, Friends With Benefits, Lending a Hand), several camp requests, and unique weapons like the Rare Rolling Block Rifle can be permanently missed if you advance past Chapters 4 or 6.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/gold-bars-treasure-maps": {
+    label: "Gold Bars & Treasure Maps",
+    answer:
+      "Grab free early gold bars in Limpany and the Cotorra Springs train wreck, then chain Jack Hall Gang (2 bars) and Poisonous Trail (4 bars) in Chapter 2 for fast $500-per-bar sales at any Fence.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/trinkets-talismans": {
+    label: "Trinkets & Talismans",
+    answer:
+      "Craft the Buck Antler Trinket immediately to upgrade skinned pelts to 3-star Perfect quality, and the Pronghorn Horn Trinket later to prevent horse-stowed carcasses from spoiling.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
 } as const;

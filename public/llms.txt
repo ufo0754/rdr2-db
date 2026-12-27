@@ -14,3 +14,6 @@ Steam App ID: 1174180
 - /challenges-guide : All 90 challenges across 9 categories with quick tips
 - /hunting-weapons : Clean 3-star hunting weapon and ammo reference by animal size
 - /exotics-hunting-requests : Algernon Wasp 5-list Exotics & Ms. Hobbs 5-set Hunting Requests survival guide
+- /missable-content-checklist : Interactive chapter-filtered checklist for 4 missable trophies, weapons & camp requests
+- /gold-bars-treasure-maps : Early gold bars (Limpany, Cotorra Springs) & 4 major treasure maps
+- /trinkets-talismans : Legendary animal trinket perks (Buck Antler, Pronghorn Horn, Beaver Tooth)
