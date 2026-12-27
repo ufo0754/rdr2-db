@@ -28,6 +28,8 @@ export function Footer() {
             <Link href="/missable-content-checklist" className="hover:underline">Missables</Link>
             <Link href="/gold-bars-treasure-maps" className="hover:underline">Gold Bars</Link>
             <Link href="/trinkets-talismans" className="hover:underline">Trinkets</Link>
+            <Link href="/best-saddles-comparison" className="hover:underline">Saddles</Link>
+            <Link href="/collectibles-cheats-honor" className="hover:underline">Collectibles</Link>
             <Link href="/pc-stutter-fix" className="hover:underline">Stutter Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>
             <Link href="/privacy" className="hover:underline">Privacy</Link>

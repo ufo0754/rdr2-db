@@ -79,4 +79,16 @@ export const guides = {
       "Craft the Buck Antler Trinket immediately to upgrade skinned pelts to 3-star Perfect quality, and the Pronghorn Horn Trinket later to prevent horse-stowed carcasses from spoiling.",
     sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
   },
+  "/best-saddles-comparison": {
+    label: "Best Saddles Comparison",
+    answer:
+      "Nacogdoches + Hooded Stirrups leads raw speed (+3) and stamina efficiency in both Story Mode and RDO, while Panther Trail and Beaver Roping top crafted Trapper saddles with zero stirrup tuning.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/collectibles-cheats-honor": {
+    label: "Collectibles, Cheats & Honor",
+    answer:
+      "Track RDR2's 14 Legendary Fish, 20 Dreamcatchers, 30 Dinosaur Bones, and 10 Rock Carvings—plus remember that Cheat Codes disable saving and High Honor grants up to 50% store discounts.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
 } as const;

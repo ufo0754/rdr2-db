@@ -17,3 +17,5 @@ Steam App ID: 1174180
 - /missable-content-checklist : Interactive chapter-filtered checklist for 4 missable trophies, weapons & camp requests
 - /gold-bars-treasure-maps : Early gold bars (Limpany, Cotorra Springs) & 4 major treasure maps
 - /trinkets-talismans : Legendary animal trinket perks (Buck Antler, Pronghorn Horn, Beaver Tooth)
+- /best-saddles-comparison : Nacogdoches + Hooded Stirrups vs Panther Trail vs Beaver Roping saddle stats
+- /collectibles-cheats-honor : 14 Legendary Fish, 20 Dreamcatchers, 30 Dino Bones, 10 Rock Carvings, Cheats & Honor guide
