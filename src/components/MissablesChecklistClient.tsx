@@ -22,19 +22,21 @@ const MISSABLES = [
 export function MissablesChecklistClient() {
   const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [chapter, setChapter] = useState<ChapterFilter>("All");
+  const [temporary, setTemporary] = useState(false);
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) setChecked(JSON.parse(raw));
-    } catch { /* ignore */ }
+      const stored = raw && JSON.parse(raw);
+      if (stored && typeof stored === "object" && !Array.isArray(stored)) setChecked(stored);
+    } catch { setTemporary(true); }
     setHydrated(true);
   }, []);
 
   useEffect(() => {
     if (!hydrated) return;
-    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(checked)); } catch { /* ignore */ }
+    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(checked)); } catch { setTemporary(true); }
   }, [checked, hydrated]);
 
   const filtered = useMemo(
@@ -51,13 +53,18 @@ export function MissablesChecklistClient() {
           <p className="text-base font-semibold" style={{ color: "var(--ap-text)" }}>
             Missables Progress: {done} / {MISSABLES.length} ({pct}%)
           </p>
-          <p className="text-xs" style={{ color: "var(--ap-muted)" }}>Saved locally in your browser (spoiler-free, no login).</p>
+          <p className="text-xs" style={{ color: "var(--ap-muted)" }}>{temporary ? "Storage unavailable. Changes may be lost on reload." : "Saved in this browser · No login required"}</p>
         </div>
         <button
           type="button"
           data-track="reset_missables"
-          onClick={() => setChecked({})}
-          className="inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium hover:opacity-80"
+          disabled={!hydrated || done === 0}
+          onClick={() => {
+            if (window.confirm("Clear all checked items across every chapter? This cannot be undone.")) {
+              setChecked({});
+            }
+          }}
+          className="disabled:opacity-50 inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium hover:opacity-80"
           style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
         >
           <RotateCcw className="h-3.5 w-3.5" /> Reset
@@ -72,12 +79,13 @@ export function MissablesChecklistClient() {
               key={c}
               type="button"
               data-track={`missable_filter_${c}`}
+              aria-pressed={active}
               onClick={() => setChapter(c)}
               className="rounded-full border px-3 py-1 text-xs font-semibold"
               style={{
                 backgroundColor: active ? "var(--ap-accent)" : "var(--ap-recessed)",
                 borderColor: active ? "var(--ap-accent)" : "var(--ap-border)",
-                color: active ? "#fff" : "var(--ap-text)",
+                color: active ? "var(--ap-bg)" : "var(--ap-text)",
               }}
             >
               {c}
@@ -100,7 +108,6 @@ export function MissablesChecklistClient() {
               style={{
                 backgroundColor: "var(--ap-recessed)",
                 borderColor: isDone ? "var(--ap-accent)" : "var(--ap-border)",
-                opacity: isDone ? 0.72 : 1,
               }}
             >
               <span
@@ -108,7 +115,7 @@ export function MissablesChecklistClient() {
                 style={{
                   backgroundColor: isDone ? "var(--ap-accent)" : "transparent",
                   borderColor: isDone ? "var(--ap-accent)" : "var(--ap-border)",
-                  color: "#fff",
+                  color: "var(--ap-bg)",
                 }}
               >
                 {isDone && <Check className="h-3.5 w-3.5" />}
