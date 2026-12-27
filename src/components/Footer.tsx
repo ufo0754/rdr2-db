@@ -24,6 +24,7 @@ export function Footer() {
           <div className="flex flex-wrap gap-4">
             <Link href="/challenges-guide" className="hover:underline">Challenges</Link>
             <Link href="/hunting-weapons" className="hover:underline">Weapons</Link>
+            <Link href="/exotics-hunting-requests" className="hover:underline">Exotics</Link>
             <Link href="/pc-stutter-fix" className="hover:underline">Stutter Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>
             <Link href="/privacy" className="hover:underline">Privacy</Link>

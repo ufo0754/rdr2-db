@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/horses-comparison`, lastModified: "2026-12-25", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/challenges-guide`, lastModified: "2026-12-25", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/hunting-weapons`, lastModified: "2026-12-25", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/exotics-hunting-requests`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/about`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.4 },
     { url: `${base}/privacy`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/terms`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.3 },

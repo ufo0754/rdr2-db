@@ -13,3 +13,4 @@ Steam App ID: 1174180
 - /horses-comparison : Top RDR2 horse stats, handling types, and spawn locations
 - /challenges-guide : All 90 challenges across 9 categories with quick tips
 - /hunting-weapons : Clean 3-star hunting weapon and ammo reference by animal size
+- /exotics-hunting-requests : Algernon Wasp 5-list Exotics & Ms. Hobbs 5-set Hunting Requests survival guide

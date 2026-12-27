@@ -55,4 +55,10 @@ export const guides = {
       "Always study animals first to inspect their star rating and recommended weapon: Small Game Arrows for tiny prey (squirrels, small birds), Varmint Rifle for rabbits/beavers/iguanas/badgers, and Rifle/Bolt Action or Improved Arrows for deer, elk, cougars, panthers, and bison.",
     sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
   },
+  "/exotics-hunting-requests": {
+    label: "Exotics & Hunting Requests",
+    answer:
+      "Both Algernon Wasp's 5-stage Exotics questline and Ms. Hobbs's 5-stage Hunting Requests stay unchecked on the 100% log until the entire chain is finished. Pre-collect feathers, orchids, and pristine small carcasses before picking up active requests to avoid lowered spawn rates and spoilage.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
 } as const;
