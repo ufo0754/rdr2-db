@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
     "No-login Red Dead Redemption 2 companion tools: track all 21 perfect pelts for the Legend of the East Satchel, Pearson camp upgrades, Trapper outfits, and generate optimized PC system.xml presets.",
   email: "hello@rdr2db.com",
   themeKey: "rdr2_theme",
-  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID || "",
+  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_ID || "zzjxxuvpus",
   sameAs: (process.env.NEXT_PUBLIC_SAME_AS ?? "")
     .split(",")
     .map((u) => u.trim())

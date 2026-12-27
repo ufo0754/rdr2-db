@@ -8,7 +8,7 @@ import { SITE_CONFIG } from "@/lib/site";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "";
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-PR4SS3F6ZX";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },

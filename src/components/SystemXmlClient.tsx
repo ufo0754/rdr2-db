@@ -14,7 +14,8 @@ export function SystemXmlClient() {
   const [res, setRes] = useState<ResolutionTier>("1440p");
   const [api, setApi] = useState<ApiChoice>("kSettingAPI_Vulkan");
   const [mode, setMode] = useState<PresetMode>("balanced");
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState("");
+  const [manual, setManual] = useState(false);
 
   const xml = useMemo(() => {
     const tex =
@@ -70,11 +71,12 @@ export function SystemXmlClient() {
   const copyXml = async () => {
     try {
       await navigator.clipboard.writeText(xml);
-      setCopied(true);
+      setManual(false);
+      setCopied(xml);
       trackGoal("system_xml_copied");
-      setTimeout(() => setCopied(false), 1800);
+      setTimeout(() => setCopied(""), 1800);
     } catch {
-      setCopied(false);
+      setManual(true);
     }
   };
 
@@ -152,17 +154,18 @@ export function SystemXmlClient() {
         </span>
         <button
           type="button"
-          data-track="copy_system_xml"
+          data-track="copy_system_xml" aria-live="polite"
           onClick={copyXml}
           className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
           style={{ backgroundColor: "var(--ap-accent)" }}
         >
-          {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
-          {copied ? "Copied XML" : "Copy system.xml"}
+          {copied === xml ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+          {copied === xml ? "Copied XML" : "Copy system.xml"}
         </button>
       </div>
 
-      <pre
+      {manual && <p role="status">Clipboard unavailable. Select the preview below and copy it manually.</p>}
+      <pre tabIndex={0} aria-label="system.xml preview"
         className="max-h-80 overflow-x-auto rounded-xl border p-4 font-mono text-xs leading-relaxed"
         style={{ backgroundColor: "var(--ap-recessed)", borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
       >

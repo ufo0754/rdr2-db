@@ -1,5 +1,6 @@
 "use client";
 
+import { MountainSnow } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SITE_CONFIG } from "@/lib/site";
@@ -28,12 +29,7 @@ export function Navbar() {
           className="flex shrink-0 items-center gap-2 transition-opacity hover:opacity-80"
           style={{ color: "var(--ap-text)" }}
         >
-          <span
-            className="flex h-6 w-6 items-center justify-center rounded-md text-[10px] font-bold tracking-tight"
-            style={{ backgroundColor: "var(--ap-accent)", color: "#fff" }}
-          >
-            R2
-          </span>
+          <MountainSnow aria-hidden="true" className="insignia" />
           <span className="text-[13px] font-semibold tracking-tight">{SITE_CONFIG.name}</span>
         </Link>
 
@@ -47,7 +43,7 @@ export function Navbar() {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   onClick={(e) => {
-                    if (active) e.preventDefault();
+                    if (active && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) e.preventDefault();
                   }}
                   className={`${idx >= 3 ? "hidden md:inline" : "inline"} text-xs font-medium transition-opacity hover:opacity-80`}
                   style={{

@@ -29,31 +29,13 @@ const HOME_FAQS = [
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8 px-4 py-8 sm:px-6 sm:py-12">
-      <div className="space-y-3">
-        <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: "var(--ap-accent)" }}>
-          No Login · Second-Screen Tracker
-        </p>
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ color: "var(--ap-text)" }}>
-          RDR2 3-Star Perfect Pelt Tracker
-        </h1>
-        <p className="max-w-2xl text-sm leading-relaxed" style={{ color: "var(--ap-muted)" }}>
-          Check off all 21 Legend of the East Satchel pelts, Pearson camp upgrades, and Trapper gear with a live remaining shopping list and exact 3-star weapon hints.
-        </p>
-        <div className="flex flex-wrap gap-2.5 pt-1">
-          <Link
-            href="/system-xml-generator"
-            className="rounded-lg px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "var(--ap-accent)" }}
-          >
-            system.xml FPS Generator
-          </Link>
-          <Link
-            href="/legend-of-the-east-satchel"
-            className="rounded-lg border px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-80"
-            style={{ borderColor: "var(--ap-border)", color: "var(--ap-text)" }}
-          >
-            Satchel Route Guide
-          </Link>
+      <div className="panorama">
+        <p>Red Dead Redemption 2</p>
+        <h1>RDR2 3-Star Perfect Pelt Tracker</h1>
+        <p>Check off each perfect pelt and see what’s left to hunt. No sign-in needed.</p>
+        <div>
+          <Link href="/system-xml-generator">system.xml ↗</Link>
+          <Link href="/legend-of-the-east-satchel">Satchel guide ↗</Link>
         </div>
       </div>
 
