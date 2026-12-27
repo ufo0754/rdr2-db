@@ -91,4 +91,16 @@ export const guides = {
       "Track RDR2's 14 Legendary Fish, 20 Dreamcatchers, 30 Dinosaur Bones, and 10 Rock Carvings—plus remember that Cheat Codes disable saving and High Honor grants up to 50% store discounts.",
     sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
   },
+  "/rdo-roles-gold-farming": {
+    label: "RDO Roles & Gold Farming",
+    answer:
+      "Bounty Hunter is the only Red Dead Online role that pays Gold Bars directly. Combine the 12-minute rule, 2.5x daily streaks, Etta Doyle solo runs, and Award resets for steady gold.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/pc-mods-best-weapons": {
+    label: "PC Mods & Best Weapons",
+    answer:
+      "Back up saves before installing Lenny's Mod Loader, Rampage Trainer, or WhyEm's DLC from Nexus Mods. In Story Mode, grab free Lancaster Repeater and Schofield Revolver early in Chapter 2.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
 } as const;

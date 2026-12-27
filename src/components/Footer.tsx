@@ -30,6 +30,8 @@ export function Footer() {
             <Link href="/trinkets-talismans" className="hover:underline">Trinkets</Link>
             <Link href="/best-saddles-comparison" className="hover:underline">Saddles</Link>
             <Link href="/collectibles-cheats-honor" className="hover:underline">Collectibles</Link>
+            <Link href="/rdo-roles-gold-farming" className="hover:underline">RDO Gold</Link>
+            <Link href="/pc-mods-best-weapons" className="hover:underline">Mods &amp; Guns</Link>
             <Link href="/pc-stutter-fix" className="hover:underline">Stutter Fix</Link>
             <Link href="/about" className="hover:underline">About</Link>
             <Link href="/privacy" className="hover:underline">Privacy</Link>

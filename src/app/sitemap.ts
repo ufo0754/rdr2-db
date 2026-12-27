@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/trinkets-talismans`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/best-saddles-comparison`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/collectibles-cheats-honor`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/rdo-roles-gold-farming`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/pc-mods-best-weapons`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/about`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.4 },
     { url: `${base}/privacy`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.3 },
     { url: `${base}/terms`, lastModified: "2026-12-27", changeFrequency: "monthly", priority: 0.3 },

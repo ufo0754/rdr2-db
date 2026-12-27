@@ -19,3 +19,5 @@ Steam App ID: 1174180
 - /trinkets-talismans : Legendary animal trinket perks (Buck Antler, Pronghorn Horn, Beaver Tooth)
 - /best-saddles-comparison : Nacogdoches + Hooded Stirrups vs Panther Trail vs Beaver Roping saddle stats
 - /collectibles-cheats-honor : 14 Legendary Fish, 20 Dreamcatchers, 30 Dino Bones, 10 Rock Carvings, Cheats & Honor guide
+- /rdo-roles-gold-farming : Red Dead Online role order & gold farming (12-min rule, Etta Doyle, Award resets)
+- /pc-mods-best-weapons : Essential PC mods overview (LML, Rampage, WhyEm's) & free early Lancaster/Schofield locations
