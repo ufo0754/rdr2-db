@@ -1,0 +1,15 @@
+# RDR2 DB — Red Dead Redemption 2 Tools & Checklists
+> Unofficial, no-login Red Dead Redemption 2 companion tools for PC and console players.
+Site: https://www.rdr2db.com
+Steam App ID: 1174180
+
+## Core Tools & Guides
+- / : 3-Star Perfect Pelt Tracker (all 21 satchel pelts, Pearson camp upgrades, Trapper picks, remaining tally)
+- /system-xml-generator : Interactive PC system.xml FPS preset generator by GPU VRAM, resolution, and API
+- /legend-of-the-east-satchel : Complete Legend of the East Satchel crafting order and prerequisites
+- /trapper-pelts : Trapper perfect pelts, saddles, and outfit materials guide
+- /camp-upgrades : Pearson camp upgrade pelts and carcass requirements
+- /pc-stutter-fix : PC stutter, Vulkan vs DX12, and ERR_GFX_STATE crash fixes
+- /horses-comparison : Top RDR2 horse stats, handling types, and spawn locations
+- /challenges-guide : All 90 challenges across 9 categories with quick tips
+- /hunting-weapons : Clean 3-star hunting weapon and ammo reference by animal size

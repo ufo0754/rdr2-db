@@ -1,0 +1,58 @@
+export const reviewedOn = "2026-12-27";
+
+export const guides = {
+  "/": {
+    label: "3-Star Pelt Tracker",
+    answer:
+      "Crafting all 7 satchels for the Legend of the East Satchel requires exactly 21 perfect pelts, skins, or carcasses (including 7 Deer, 2 Elk, 1 Squirrel Carcass, 1 Iguana Skin, 1 Panther, 1 Cougar, and 1 Wolf). Track every remaining item locally in your browser with no login required.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/system-xml-generator": {
+    label: "system.xml Generator",
+    answer:
+      "Paste generated XML values into Documents\\Rockstar Games\\Red Dead Redemption 2\\Settings\\system.xml after backing up the original file. Select Vulkan for stability on most AMD/NVIDIA setups or DX12 when testing alternative frame pacing.",
+    sources: [["PC Settings Guide Reference", "https://github.com/Forceflow/rdr2_settings_parser"]],
+  },
+  "/legend-of-the-east-satchel": {
+    label: "Legend of the East Satchel",
+    answer:
+      "Buy Leather Working Tools from the camp ledger ($225 after Strauss's Chapter 2 lending mission) and craft the Legendary Buck Trinket first to boost your chance of upgrading skinned pelts to 3-star Perfect quality.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/trapper-pelts": {
+    label: "Trapper Pelts Guide",
+    answer:
+      "Sell perfect pelts directly to the Trapper rather than regular butchers so they enter his crafting inventory immediately for reinforced outfits, hats, saddles, and legendary gear.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/camp-upgrades": {
+    label: "Camp Upgrades",
+    answer:
+      "Pearson's cosmetic camp upgrades are optional for gameplay stats but give a great Chapter 2 hunting checklist alongside satchels. Remember that Moose Antlers and Elk Antlers are stored separately from pelts.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/pc-stutter-fix": {
+    label: "PC Stutter & ERR_GFX_STATE Fix",
+    answer:
+      "To resolve ERR_GFX_STATE crashes, delete the sga_* cache files inside Documents\\Rockstar Games\\Red Dead Redemption 2\\Settings\\ and add -ignorepipelinecache to Steam or Rockstar Launcher launch options.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/horses-comparison": {
+    label: "Horses Comparison",
+    answer:
+      "For early Chapter 2 story players, the wild White Arabian near Lake Isabella offers top-tier acceleration and handling for free, while Missouri Fox Trotter and Turkoman excel in balanced stamina, health, and bravery.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/challenges-guide": {
+    label: "90 Challenges Guide",
+    answer:
+      "RDR2 features 9 challenge categories with 10 ranks each (90 total) required for 100% completion and unlocking the Legend of the East outfit. Gambler 8 and Herbalist 9 are the longest RNG/tracking hurdles.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+  "/hunting-weapons": {
+    label: "Hunting Weapons & Ammo",
+    answer:
+      "Always study animals first to inspect their star rating and recommended weapon: Small Game Arrows for tiny prey (squirrels, small birds), Varmint Rifle for rabbits/beavers/iguanas/badgers, and Rifle/Bolt Action or Improved Arrows for deer, elk, cougars, panthers, and bison.",
+    sources: [["Red Dead Redemption 2 on Steam", "https://store.steampowered.com/app/1174180/"]],
+  },
+} as const;
